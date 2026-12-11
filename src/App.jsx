@@ -1,4 +1,4 @@
-import App.css from "./App.css"
+import "./App.css";
 
 const App = () => {
     return (
