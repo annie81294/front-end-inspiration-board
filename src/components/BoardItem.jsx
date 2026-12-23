@@ -1,11 +1,13 @@
+
+
 const BoardItem = ({ board, onSelect }) => {
   return (
     <div className="board-item">
       <h3>{board.title}</h3>
 
-      <p>{board.description}</p>
+      <p>{board.owner}</p>
 
-      <button onClick={() => onSelect(board.id)}>
+      <button onClick={() => onSelect(board.board_id)}>
         View Board
       </button>
     </div>
